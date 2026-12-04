@@ -1,68 +1,21 @@
-<svg width="100%" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f0c29">
-        <animate attributeName="stop-color" values="#0f0c29;#302b63;#24243e;#0f0c29" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#302b63">
-        <animate attributeName="stop-color" values="#302b63;#3a0ca3;#7209b7;#302b63" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#24243e">
-        <animate attributeName="stop-color" values="#24243e;#0f0c29;#3a0ca3;#24243e" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="50%" stop-color="#ff2fb3"/>
-      <stop offset="100%" stop-color="#00e5ff"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="4s" repeatCount="indefinite"/>
-    </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <style>
-      .star { animation: twinkle 2.5s infinite ease-in-out; }
-      .star:nth-child(2){ animation-delay: .4s }
-      .star:nth-child(3){ animation-delay: .8s }
-      .star:nth-child(4){ animation-delay: 1.2s }
-      .star:nth-child(5){ animation-delay: 1.6s }
-      @keyframes twinkle { 0%,100%{ opacity:.15; } 50%{ opacity:1; } }
-      .float { animation: floaty 3s ease-in-out infinite; }
-      @keyframes floaty { 0%,100%{ transform: translateY(0px);} 50%{ transform: translateY(-6px);} }
-      .cursor { animation: blink 1s step-end infinite; }
-      @keyframes blink { 50% { opacity: 0; } }
-      text.type { font-family: 'Courier New', monospace; }
-    </style>
-  </defs>
-
-  <rect width="1200" height="220" rx="18" fill="url(#bgGrad)"/>
-
-  <!-- twinkling stars -->
-  <circle class="star" cx="60" cy="40" r="2" fill="#ffffff"/>
-  <circle class="star" cx="1120" cy="60" r="2.5" fill="#ffffff"/>
-  <circle class="star" cx="150" cy="170" r="1.8" fill="#ffffff"/>
-  <circle class="star" cx="1050" cy="180" r="2" fill="#ffffff"/>
-  <circle class="star" cx="600" cy="30" r="1.5" fill="#ffffff"/>
-
-  <!-- floating code brackets -->
-  <text class="float" x="40" y="130" font-size="70" fill="#ff2fb3" opacity="0.25" font-family="monospace">&lt;/&gt;</text>
-  <text class="float" x="1050" y="150" font-size="60" fill="#00e5ff" opacity="0.25" font-family="monospace">{ }</text>
-
-  <text x="600" y="105" text-anchor="middle" font-size="46" font-weight="700"
-        font-family="'Segoe UI', Verdana, sans-serif" fill="url(#textGrad)" filter="url(#glow)">
-    Hi, I'm Thuyavan M 👋
-  </text>
-
-  <text x="600" y="150" text-anchor="middle" class="type" font-size="22" fill="#c9d1d9">
-    MERN Stack Developer &#8226; AI/LLM Builder &#8226; CSE Undergrad
-    <tspan class="cursor" fill="#00e5ff">|</tspan>
-  </text>
-
-  <text x="600" y="185" text-anchor="middle" font-size="15" fill="#8b949e" font-family="monospace">
-    🏆 1st Prize @ Kings Engineering College Expo &#8226; 20+ competing teams
-  </text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Thuyavan M — Full-stack and Flutter developer</title><desc id="desc">Building thoughtful software for the web, mobile and AI. Based in Tamil Nadu, India.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26394f" stroke-width=".5"/></pattern>
+<linearGradient id="accent"><stop stop-color="#67e8cf"/><stop offset="1" stop-color="#729cff"/></linearGradient>
+<style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}.orbit{transform-origin:974px 210px;animation:spin 32s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.flow{stroke-dasharray:9 12;animation:flow 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.35}}@keyframes flow{to{stroke-dashoffset:-84}}@media(prefers-reduced-motion:reduce){.orbit,.pulse,.flow{animation:none}}</style></defs>
+<rect width="1200" height="440" rx="24" fill="#0b1220"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
+<rect x="32" y="32" width="1136" height="376" rx="18" fill="#111e30" stroke="#26394f"/>
+<circle cx="65" cy="61" r="5" fill="#f27b83"/><circle cx="83" cy="61" r="5" fill="#e9bd66"/><circle cx="101" cy="61" r="5" fill="#67c9a0"/>
+<text x="125" y="66" fill="#9eb0c9" font-size="13" class="mono">thuyavan / developer workspace</text>
+<text x="65" y="125" fill="#67e8cf" font-size="14" letter-spacing="3">FULL-STACK · FLUTTER · AI</text>
+<text x="60" y="205" fill="#edf5ff" font-size="72" font-weight="750" letter-spacing="-3">Thuyavan M<tspan fill="#67e8cf">.</tspan></text>
+<text x="65" y="251" fill="#edf5ff" font-size="25">From an idea to an app you can use.</text>
+<text x="65" y="285" fill="#9eb0c9" font-size="17">Web platforms. Android apps. Intelligent experiences.</text>
+<rect x="65" y="326" width="280" height="40" rx="20" fill="#0b1220" stroke="#26394f"/><circle class="pulse" cx="86" cy="346" r="5" fill="#67e8cf"/><text x="101" y="352" fill="#edf5ff" font-size="14">Open to internships &amp; collaboration</text>
+<text x="368" y="352" fill="#9eb0c9" font-size="14">Tamil Nadu, India / CSE ’27</text>
+<circle cx="974" cy="210" r="124" fill="#0b1220" stroke="#26394f"/><circle cx="974" cy="210" r="95" fill="none" stroke="#26394f" stroke-dasharray="3 9"/>
+<g class="orbit"><circle cx="974" cy="86" r="8" fill="#67e8cf"/><circle cx="974" cy="334" r="6" fill="#729cff"/></g>
+<path class="flow" d="M870 210H1078M974 106V314" stroke="#26394f" fill="none"/>
+<rect x="910" y="153" width="128" height="114" rx="24" fill="#111e30" stroke="url(#accent)" stroke-width="2"/>
+<text x="974" y="225" text-anchor="middle" font-size="43" font-weight="700" fill="#edf5ff" class="mono">&lt;/&gt;</text>
+<text x="974" y="379" text-anchor="middle" fill="#9eb0c9" font-size="12" letter-spacing="3">DESIGN / BUILD / SHIP</text></svg>
