@@ -33,7 +33,7 @@
 <tr>
 <td width="38%" align="center" valign="middle">
 
-<img src="./thuyavan-lanyard.svg" alt="Thuyavan M ID badge" width="330"/>
+<img src="./about-me-lanyard.svg" alt="Thuyavan M ID badge" width="330"/>
 
 </td>
 <td width="62%" valign="top">
