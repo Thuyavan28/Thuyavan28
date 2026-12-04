@@ -1,21 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
-<title id="title">Thuyavan M — Full-stack and Flutter developer</title><desc id="desc">Building thoughtful software for the web, mobile and AI. Based in Tamil Nadu, India.</desc>
-<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#26394f" stroke-width=".5"/></pattern>
-<linearGradient id="accent"><stop stop-color="#67e8cf"/><stop offset="1" stop-color="#729cff"/></linearGradient>
-<style>text{font-family:Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,monospace}.orbit{transform-origin:974px 210px;animation:spin 32s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.flow{stroke-dasharray:9 12;animation:flow 5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.35}}@keyframes flow{to{stroke-dashoffset:-84}}@media(prefers-reduced-motion:reduce){.orbit,.pulse,.flow{animation:none}}</style></defs>
-<rect width="1200" height="440" rx="24" fill="#0b1220"/><rect width="1200" height="440" rx="24" fill="url(#grid)"/>
-<rect x="32" y="32" width="1136" height="376" rx="18" fill="#111e30" stroke="#26394f"/>
-<circle cx="65" cy="61" r="5" fill="#f27b83"/><circle cx="83" cy="61" r="5" fill="#e9bd66"/><circle cx="101" cy="61" r="5" fill="#67c9a0"/>
-<text x="125" y="66" fill="#9eb0c9" font-size="13" class="mono">thuyavan / developer workspace</text>
-<text x="65" y="125" fill="#67e8cf" font-size="14" letter-spacing="3">FULL-STACK · FLUTTER · AI</text>
-<text x="60" y="205" fill="#edf5ff" font-size="72" font-weight="750" letter-spacing="-3">Thuyavan M<tspan fill="#67e8cf">.</tspan></text>
-<text x="65" y="251" fill="#edf5ff" font-size="25">From an idea to an app you can use.</text>
-<text x="65" y="285" fill="#9eb0c9" font-size="17">Web platforms. Android apps. Intelligent experiences.</text>
-<rect x="65" y="326" width="280" height="40" rx="20" fill="#0b1220" stroke="#26394f"/><circle class="pulse" cx="86" cy="346" r="5" fill="#67e8cf"/><text x="101" y="352" fill="#edf5ff" font-size="14">Open to internships &amp; collaboration</text>
-<text x="368" y="352" fill="#9eb0c9" font-size="14">Tamil Nadu, India / CSE ’27</text>
-<circle cx="974" cy="210" r="124" fill="#0b1220" stroke="#26394f"/><circle cx="974" cy="210" r="95" fill="none" stroke="#26394f" stroke-dasharray="3 9"/>
-<g class="orbit"><circle cx="974" cy="86" r="8" fill="#67e8cf"/><circle cx="974" cy="334" r="6" fill="#729cff"/></g>
-<path class="flow" d="M870 210H1078M974 106V314" stroke="#26394f" fill="none"/>
-<rect x="910" y="153" width="128" height="114" rx="24" fill="#111e30" stroke="url(#accent)" stroke-width="2"/>
-<text x="974" y="225" text-anchor="middle" font-size="43" font-weight="700" fill="#edf5ff" class="mono">&lt;/&gt;</text>
-<text x="974" y="379" text-anchor="middle" fill="#9eb0c9" font-size="12" letter-spacing="3">DESIGN / BUILD / SHIP</text></svg>
+<svg width="1200" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060f"/>
+      <stop offset="50%" stop-color="#0f0c29"/>
+      <stop offset="100%" stop-color="#150a2e"/>
+    </linearGradient>
+    <linearGradient id="nameGradD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="50%" stop-color="#ff2fb3"/>
+      <stop offset="100%" stop-color="#7209b7"/>
+    </linearGradient>
+    <filter id="glowD"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .starD{animation:twinkleD 2.6s infinite ease-in-out}
+      .starD:nth-child(2){animation-delay:.4s}.starD:nth-child(3){animation-delay:.9s}
+      .starD:nth-child(4){animation-delay:1.3s}.starD:nth-child(5){animation-delay:1.8s}
+      .starD:nth-child(6){animation-delay:.6s}
+      @keyframes twinkleD{0%,100%{opacity:.15}50%{opacity:1}}
+      .floatD{animation:floatyD 3.4s ease-in-out infinite}
+      @keyframes floatyD{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .typeLine{overflow:hidden;white-space:nowrap;animation:typeD 3.5s steps(38,end) infinite}
+      @keyframes typeD{0%{width:0}60%{width:100%}100%{width:100%}}
+      .cursorD{animation:blinkD 1s step-end infinite}
+      @keyframes blinkD{50%{opacity:0}}
+      .badgeD{animation:pulseD 2.4s ease-in-out infinite}
+      @keyframes pulseD{0%,100%{opacity:.55}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="20" fill="url(#bgGradD)"/>
+
+  <circle class="starD" cx="55" cy="35" r="2" fill="#fff"/>
+  <circle class="starD" cx="1140" cy="55" r="2.4" fill="#fff"/>
+  <circle class="starD" cx="140" cy="220" r="1.8" fill="#fff"/>
+  <circle class="starD" cx="1080" cy="210" r="2" fill="#fff"/>
+  <circle class="starD" cx="620" cy="25" r="1.5" fill="#fff"/>
+  <circle class="starD" cx="900" cy="200" r="1.6" fill="#fff"/>
+
+  <text class="floatD" x="35" y="150" font-size="80" fill="#ff2fb3" opacity="0.18" font-family="monospace">&lt;/&gt;</text>
+  <text class="floatD" x="1060" y="170" font-size="70" fill="#00e5ff" opacity="0.18" font-family="monospace">{ }</text>
+
+  <text x="600" y="95" text-anchor="middle" font-size="48" font-weight="800"
+        font-family="'Segoe UI', Verdana, sans-serif" fill="url(#nameGradD)" filter="url(#glowD)">
+    Thuyavan M
+  </text>
+
+  <g>
+    <clipPath id="clipTypeD"><rect class="typeLine" x="0" y="0" width="0" height="40"/></clipPath>
+  </g>
+  <text x="600" y="135" text-anchor="middle" font-size="22" fill="#e6edf3" font-family="'Segoe UI', sans-serif" font-weight="600">
+    MERN Stack Developer &#8226; AI / LLM Engineer &#8226; CSE Undergraduate
+  </text>
+
+  <text x="600" y="170" text-anchor="middle" font-size="17" fill="#8b949e" font-family="'Fira Code', monospace">
+    const role = "Building production-grade full-stack apps"<tspan class="cursorD" fill="#00e5ff">|</tspan>
+  </text>
+
+  <g class="badgeD" transform="translate(430,195)">
+    <rect width="340" height="34" rx="17" fill="#ff2fb31a" stroke="#ff2fb3" stroke-width="1.2"/>
+    <text x="170" y="22" text-anchor="middle" font-size="14" fill="#ff9fd6" font-family="monospace">🏆 1st Prize · Kings Engg College Expo 2026</text>
+  </g>
+</svg>
